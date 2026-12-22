@@ -1,0 +1,64 @@
+10.0.405
+  Determining projects to restore...
+  Restored /workspace/scratch/a98d8c57f1f2/HWID/Desktop/Desktop.csproj (in 4.22 sec).
+  Restored /workspace/scratch/a98d8c57f1f2/HWID/Tests/Tests.csproj (in 4.22 sec).
+  Restored /workspace/scratch/a98d8c57f1f2/HWID/Core/Core.csproj (in 4.22 sec).
+  Core -> /workspace/scratch/a98d8c57f1f2/HWID/Core/bin/Release/net10.0/Core.dll
+  Desktop -> /workspace/scratch/a98d8c57f1f2/HWID/Desktop/bin/Release/net10.0-windows/win-x64/HwidManager.dll
+  Tests -> /workspace/scratch/a98d8c57f1f2/HWID/Tests/bin/Release/net10.0/Tests.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:06.68
+PASS 1  Volume GUID path accepted
+PASS 2  Registry target blocked
+PASS 3  Path suffix blocked
+PASS 4  Invalid label blocked
+PASS 5  Label length enforced
+PASS 6  Invalid computer name rejected
+PASS 7  Invalid computer name rejected
+PASS 8  Invalid computer name rejected
+PASS 9  Invalid computer name rejected
+PASS 10  Invalid computer name rejected
+PASS 11  Invalid computer name rejected
+PASS 12  Invalid computer name rejected
+PASS 13  Profile round trip
+PASS 14  Unexpected profile fields blocked
+PASS 15  Latest revision selected
+PASS 16  Deletion retains history
+PASS 17  First observation preserved
+PASS 18  Stale state rejected
+PASS 19  No write on stale state
+PASS 20  Committed backup visible before write
+PASS 21  Independent read after label change
+PASS 22  Mismatched restore blocked
+PASS 23  Committed backup visible before write
+PASS 24  Restore verified
+PASS 25  Restore has its own recovery point
+PASS 26  Committed backup visible before write
+PASS 27  Write exception persisted
+PASS 28  Committed backup visible before write
+PASS 29  Silent write failure detected
+PASS 30  Committed backup visible before write
+PASS 31  Configured name differs from active name
+PASS 32  Pending rename protected
+PASS 33  Post-restart check
+PASS 34  Conflicting readings reported
+PASS 35  Unreadable target reported
+PASS 36  Unsupported check reported
+PASS 37  Database copy refuses overwrite
+PASS 38  Reopen with persistent audit, inventory and settings
+PASS 39  Reopen with persistent audit, inventory and settings
+PASS 40  SQLite backup failure propagated
+PASS 41  Backup failure prevented write
+41 checks passed. SQLite on disk, OS adapter simulated.
+  Determining projects to restore...
+  Restored /workspace/scratch/a98d8c57f1f2/HWID/Desktop/Desktop.csproj (in 375 ms).
+  Restored /workspace/scratch/a98d8c57f1f2/HWID/Core/Core.csproj (in 375 ms).
+  Core -> /workspace/scratch/a98d8c57f1f2/HWID/Core/bin/Release/net10.0/Core.dll
+  Desktop -> /workspace/scratch/a98d8c57f1f2/HWID/Desktop/bin/Release/net10.0-windows/win-x64/HwidManager.dll
+  Desktop -> /workspace/scratch/a98d8c57f1f2/release/
+../release/HwidManager.exe: PE32+ executable for MS Windows 6.00 (GUI), x86-64, 6 sections
+../release/e_sqlite3.dll:   PE32+ executable for MS Windows 6.00 (DLL), x86-64, 7 sections
